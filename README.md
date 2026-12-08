@@ -11,7 +11,7 @@
 
 I am a freelance web developer and a student of Software Engineering Technology. In my daily work, I build web applications, covering everything from the backend to the user interface.
 
-I enjoy creating clean, scalable solutions that can be developed further without needing to be rebuilt from scratch. I also take pleasure in refining user interfaces to ensure they are simple and intuitive to use.
+I enjoy creating scalable solutions that can be developed further without needing to be rebuilt from scratch. I also take pleasure in refining user interfaces to ensure they are simple and intuitive to use.
 
 I am currently open to freelance projects. If you have something you’d like to build, please get in touch via the contact details below, or take a look at my portfolio at [hysan.my](https://hysan.my).
 <br/>
